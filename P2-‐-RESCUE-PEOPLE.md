@@ -26,7 +26,6 @@ Apart from that, there are some moments when we can see two circles in the ventr
 This is again a problem of visualization, it does not affect to getting the correct location of the victims.
 
 # VIDEO
-Finally, I attach a video of the algorithm working. When travelling between boat and the survivors zone it is speeded 3x, and when doing the spiral and detecting faces is speeded 2,5x. It is done so that the video does not last more than 3 minutes.
-
+Finally, I attach a video of the algorithm working. When travelling between boat and the survivors zone it is speeded 3x, and when doing the spiral and detecting faces is speeded 2,5x. It is done so that the video does not last more than 3 minutes. [YouTube video](https://www.youtube.com/watch?v=4KRqRkMZWds)
 
 
