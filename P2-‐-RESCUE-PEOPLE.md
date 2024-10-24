@@ -21,7 +21,7 @@ As i have explained before, UTM coords are calculated, so that we can easily get
 
 When the drone has arrived to the zone, it starts describing a circle, but each time the position of the circle is reached, the angle and the radius is incremented, so in the end, we are not doing a circle, instead is a spiral. While doing that movement, the robot is always looking for faces.
 
-In order to find face, we need to rotate the ventral image of the drone, because if we dont do that we will not be able to detect any faces. The image is rotated and when a face is detected, we draw a red circle on it. Also we check if the position of this face is already in the list of survivors, and it is not too close to any of them, it is added to the list. 
+In order to find face, we need to rotate the ventral image of the drone, because if we dont do that we will not be able to detect any faces. The image is rotated and when a face is detected, we draw a red circle on it. To simplify the operations, i apply a mask to the image so that only the central part of the image is taken into account to find a face. Also we check if the position of this face is already in the list of survivors, and it is not too close to any of them, it is added to the list. 
 
 Finally, when a certain time has passed, the robot needs to return to base, in this case i set the battery to 350 seconds, so after the take off the drone will have that time to locate the survivors before returning to the safety boat. I chose that time because the robot needed a bit less to find all the victims.
 
